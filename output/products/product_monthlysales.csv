@@ -1,0 +1,462 @@
+OrderYear,OrderMonth,product_name,TotalQuantity
+2019,2,Barbecue grill,4
+2019,2,Bread machine,2
+2019,2,Butane torch,1
+2019,2,Chapati maker,10
+2019,2,Chocolatera,1
+2019,2,Chorkor oven,6
+2019,2,Communal oven,2
+2019,2,Electric cooker,3
+2019,2,Espresso machine,5
+2019,2,Fire pot,3
+2019,2,Food steamer,3
+2019,2,Halogen oven,5
+2019,2,Hot box (appliance),3
+2019,2,Instant Pot,8
+2019,2,Masonry oven,1
+2019,2,Microwave oven,3
+2019,2,Popcorn maker,4
+2019,2,Rice polisher,3
+2019,2,Roasting jack,2
+2019,2,Rocket mass heater,7
+2019,2,Self-cleaning oven,13
+2019,2,Slow cooker,10
+2019,2,Soy milk maker,10
+2019,2,Susceptor,4
+2019,2,Toaster and toaster ovens,7
+2019,2,Vacuum fryer,1
+2019,2,Waffle iron,4
+2019,3,Air fryer,3
+2019,3,Bread machine,12
+2019,3,Butane torch,7
+2019,3,Chapati maker,1
+2019,3,Cheesemelter,10
+2019,3,Chocolatera,3
+2019,3,Clome oven,7
+2019,3,Combi steamer,5
+2019,3,Convection microwave,8
+2019,3,Convection oven,2
+2019,3,Deep fryer,4
+2019,3,Fire pot,8
+2019,3,Flattop grill,6
+2019,3,Fufu Machine,4
+2019,3,Halogen oven,6
+2019,3,Hot box (appliance),3
+2019,3,Hot plate,1
+2019,3,Microwave oven,5
+2019,3,Multicooker,3
+2019,3,Oven,5
+2019,3,Pancake machine,5
+2019,3,Panini sandwich grill,2
+2019,3,Popcorn maker,3
+2019,3,Reflector oven,5
+2019,3,Rice cooker,4
+2019,3,Rice polisher,4
+2019,3,Rocket mass heater,5
+2019,3,Rotisserie,4
+2019,3,Sous-vide cooker,2
+2019,3,Stove,10
+2019,3,Waffle iron,5
+2019,3,Wet grinder,3
+2019,3,Wood-fired oven,2
+2019,4,Air fryer,11
+2019,4,Barbecue grill,3
+2019,4,Butane torch,1
+2019,4,Chapati maker,7
+2019,4,Cheesemelter,9
+2019,4,Chocolatera,6
+2019,4,Chorkor oven,2
+2019,4,Clome oven,3
+2019,4,Coffee pot,4
+2019,4,Communal oven,1
+2019,4,Convection microwave,3
+2019,4,Convection oven,5
+2019,4,Deep fryer,4
+2019,4,Electric cooker,7
+2019,4,Field kitchen,6
+2019,4,Fire pot,7
+2019,4,Flattop grill,7
+2019,4,Fufu Machine,2
+2019,4,Hot box (appliance),4
+2019,4,Instant Pot,1
+2019,4,Masonry oven,2
+2019,4,Microwave oven,7
+2019,4,Multicooker,2
+2019,4,Oven,14
+2019,4,Panini sandwich grill,5
+2019,4,Pressure cooker,5
+2019,4,Roasting jack,2
+2019,4,Russian oven,1
+2019,4,Slow cooker,4
+2019,4,Solar cooker,5
+2019,4,Stove,3
+2019,4,Susceptor,4
+2019,4,Tabun oven,4
+2019,4,Waffle iron,1
+2019,4,Wood-fired oven,7
+2019,5,Air fryer,5
+2019,5,Beehive oven,5
+2019,5,Brasero (heater),5
+2019,5,Bread machine,1
+2019,5,Butane torch,1
+2019,5,Chapati maker,6
+2019,5,Cheesemelter,4
+2019,5,Chorkor oven,3
+2019,5,Clome oven,6
+2019,5,Combi steamer,1
+2019,5,Communal oven,3
+2019,5,Convection microwave,2
+2019,5,Convection oven,8
+2019,5,Crepe maker,5
+2019,5,Deep fryer,1
+2019,5,Earth oven,5
+2019,5,Espresso machine,4
+2019,5,Fufu Machine,3
+2019,5,Halogen oven,3
+2019,5,Hot box (appliance),2
+2019,5,Instant Pot,7
+2019,5,Kitchener range,9
+2019,5,Masonry oven,5
+2019,5,Microwave oven,1
+2019,5,Oven,8
+2019,5,Pancake machine,5
+2019,5,Panini sandwich grill,6
+2019,5,Popcorn maker,9
+2019,5,Pressure cooker,4
+2019,5,Pressure fryer,9
+2019,5,Reflector oven,1
+2019,5,Rice cooker,8
+2019,5,Rice polisher,4
+2019,5,Roasting jack,1
+2019,5,Rocket mass heater,4
+2019,5,Rotisserie,5
+2019,5,Salamander broiler,2
+2019,5,Self-cleaning oven,7
+2019,5,Slow cooker,7
+2019,5,Solar cooker,2
+2019,5,Stove,4
+2019,5,Susceptor,8
+2019,5,Tabun oven,4
+2019,5,Turkey fryer,7
+2019,5,Vacuum fryer,10
+2019,5,Waffle iron,9
+2019,5,Wet grinder,9
+2019,5,Wood-fired oven,6
+2019,6,Barbecue grill,1
+2019,6,Brasero (heater),2
+2019,6,Chapati maker,5
+2019,6,Chorkor oven,2
+2019,6,Clome oven,7
+2019,6,Coffee pot,12
+2019,6,Combi steamer,4
+2019,6,Communal oven,2
+2019,6,Convection microwave,1
+2019,6,Corn roaster,10
+2019,6,Earth oven,10
+2019,6,Electric cooker,3
+2019,6,Espresso machine,1
+2019,6,Field kitchen,9
+2019,6,Fire pot,5
+2019,6,Food steamer,2
+2019,6,Halogen oven,1
+2019,6,Hot box (appliance),4
+2019,6,Hot plate,2
+2019,6,Kitchener range,8
+2019,6,Masonry oven,5
+2019,6,Mess kit,7
+2019,6,Microwave oven,2
+2019,6,Multicooker,5
+2019,6,Pancake machine,4
+2019,6,Panini sandwich grill,1
+2019,6,Pressure cooker,4
+2019,6,Pressure fryer,9
+2019,6,Reflector oven,7
+2019,6,Rice cooker,1
+2019,6,Rice polisher,3
+2019,6,Rocket mass heater,6
+2019,6,Russian oven,6
+2019,6,Solar cooker,10
+2019,6,Stove,3
+2019,6,Toaster and toaster ovens,8
+2019,6,Vacuum fryer,3
+2019,6,Waffle iron,1
+2019,6,Wet grinder,6
+2019,6,Wood-fired oven,5
+2019,7,Air fryer,6
+2019,7,Barbecue grill,5
+2019,7,Beehive oven,5
+2019,7,Brasero (heater),8
+2019,7,Butane torch,1
+2019,7,Cheesemelter,6
+2019,7,Chocolatera,4
+2019,7,Chorkor oven,6
+2019,7,Coffee pot,4
+2019,7,Communal oven,5
+2019,7,Convection microwave,5
+2019,7,Convection oven,8
+2019,7,Corn roaster,5
+2019,7,Crepe maker,5
+2019,7,Earth oven,12
+2019,7,Electric cooker,3
+2019,7,Field kitchen,5
+2019,7,Food steamer,6
+2019,7,Fufu Machine,4
+2019,7,Halogen oven,2
+2019,7,Hot plate,2
+2019,7,Instant Pot,4
+2019,7,Kitchener range,5
+2019,7,Microwave oven,6
+2019,7,Multicooker,6
+2019,7,Pancake machine,2
+2019,7,Popcorn maker,9
+2019,7,Pressure cooker,10
+2019,7,Pressure fryer,6
+2019,7,Reflector oven,1
+2019,7,Rice cooker,2
+2019,7,Roasting jack,1
+2019,7,Rotisserie,13
+2019,7,Salamander broiler,9
+2019,7,Slow cooker,4
+2019,7,Solar cooker,8
+2019,7,Sous-vide cooker,5
+2019,7,Soy milk maker,1
+2019,7,Susceptor,4
+2019,7,Tabun oven,3
+2019,7,Toaster and toaster ovens,7
+2019,7,Vacuum fryer,2
+2019,7,Wood-fired oven,3
+2019,8,Barbecue grill,1
+2019,8,Beehive oven,5
+2019,8,Bread machine,15
+2019,8,Cheesemelter,5
+2019,8,Chocolatera,5
+2019,8,Chorkor oven,9
+2019,8,Clome oven,12
+2019,8,Combi steamer,4
+2019,8,Communal oven,12
+2019,8,Convection microwave,10
+2019,8,Crepe maker,5
+2019,8,Deep fryer,2
+2019,8,Earth oven,7
+2019,8,Electric cooker,2
+2019,8,Espresso machine,4
+2019,8,Fire pot,9
+2019,8,Flattop grill,5
+2019,8,Food steamer,6
+2019,8,Fufu Machine,5
+2019,8,Instant Pot,7
+2019,8,Kitchener range,1
+2019,8,Mess kit,4
+2019,8,Microwave oven,9
+2019,8,Oven,4
+2019,8,Pancake machine,3
+2019,8,Panini sandwich grill,1
+2019,8,Pressure cooker,1
+2019,8,Pressure fryer,1
+2019,8,Reflector oven,1
+2019,8,Rice cooker,9
+2019,8,Rice polisher,4
+2019,8,Roasting jack,3
+2019,8,Rotisserie,4
+2019,8,Russian oven,5
+2019,8,Self-cleaning oven,5
+2019,8,Solar cooker,4
+2019,8,Stove,1
+2019,8,Susceptor,3
+2019,8,Toaster and toaster ovens,5
+2019,8,Vacuum fryer,7
+2019,9,Beehive oven,13
+2019,9,Bread machine,12
+2019,9,Chapati maker,9
+2019,9,Cheesemelter,8
+2019,9,Chorkor oven,2
+2019,9,Clome oven,6
+2019,9,Combi steamer,5
+2019,9,Convection microwave,6
+2019,9,Corn roaster,15
+2019,9,Crepe maker,1
+2019,9,Deep fryer,2
+2019,9,Earth oven,5
+2019,9,Electric cooker,5
+2019,9,Fire pot,5
+2019,9,Flattop grill,8
+2019,9,Food steamer,4
+2019,9,Fufu Machine,4
+2019,9,Hot plate,7
+2019,9,Kitchener range,5
+2019,9,Masonry oven,1
+2019,9,Mess kit,7
+2019,9,Multicooker,6
+2019,9,Oven,4
+2019,9,Popcorn maker,3
+2019,9,Pressure fryer,7
+2019,9,Reflector oven,1
+2019,9,Rice polisher,4
+2019,9,Roasting jack,10
+2019,9,Rocket mass heater,6
+2019,9,Rotisserie,2
+2019,9,Russian oven,1
+2019,9,Salamander broiler,2
+2019,9,Slow cooker,1
+2019,9,Soy milk maker,6
+2019,9,Stove,1
+2019,9,Tabun oven,4
+2019,9,Toaster and toaster ovens,5
+2019,9,Turkey fryer,5
+2019,9,Wood-fired oven,4
+2019,10,Air fryer,5
+2019,10,Barbecue grill,4
+2019,10,Beehive oven,5
+2019,10,Brasero (heater),7
+2019,10,Bread machine,3
+2019,10,Chorkor oven,1
+2019,10,Coffee pot,4
+2019,10,Communal oven,3
+2019,10,Convection microwave,5
+2019,10,Convection oven,2
+2019,10,Crepe maker,4
+2019,10,Deep fryer,1
+2019,10,Electric cooker,1
+2019,10,Espresso machine,4
+2019,10,Fire pot,7
+2019,10,Flattop grill,6
+2019,10,Instant Pot,4
+2019,10,Kitchener range,9
+2019,10,Masonry oven,3
+2019,10,Multicooker,3
+2019,10,Pancake machine,1
+2019,10,Panini sandwich grill,6
+2019,10,Popcorn maker,5
+2019,10,Pressure cooker,4
+2019,10,Pressure fryer,4
+2019,10,Reflector oven,4
+2019,10,Rice cooker,3
+2019,10,Roasting jack,2
+2019,10,Rocket mass heater,3
+2019,10,Russian oven,4
+2019,10,Salamander broiler,3
+2019,10,Self-cleaning oven,6
+2019,10,Slow cooker,6
+2019,10,Solar cooker,4
+2019,10,Sous-vide cooker,17
+2019,10,Stove,5
+2019,10,Susceptor,5
+2019,10,Tabun oven,1
+2019,10,Toaster and toaster ovens,3
+2019,10,Turkey fryer,3
+2019,10,Waffle iron,3
+2019,10,Wet grinder,10
+2019,10,Wood-fired oven,9
+2019,11,Barbecue grill,3
+2019,11,Beehive oven,3
+2019,11,Coffee pot,3
+2019,11,Combi steamer,4
+2019,11,Corn roaster,1
+2019,11,Crepe maker,3
+2019,11,Earth oven,6
+2019,11,Field kitchen,4
+2019,11,Fire pot,4
+2019,11,Flattop grill,8
+2019,11,Hot plate,3
+2019,11,Kitchener range,1
+2019,11,Mess kit,1
+2019,11,Pressure cooker,4
+2019,11,Pressure fryer,1
+2019,11,Reflector oven,3
+2019,11,Rice polisher,5
+2019,11,Roasting jack,5
+2019,11,Salamander broiler,4
+2019,11,Self-cleaning oven,5
+2019,11,Sous-vide cooker,3
+2019,11,Stove,9
+2019,11,Susceptor,5
+2019,11,Tabun oven,3
+2019,11,Turkey fryer,2
+2019,11,Wet grinder,5
+2019,11,Wood-fired oven,1
+2019,12,Beehive oven,9
+2019,12,Bread machine,5
+2019,12,Butane torch,6
+2019,12,Chapati maker,3
+2019,12,Cheesemelter,1
+2019,12,Chorkor oven,4
+2019,12,Coffee pot,2
+2019,12,Combi steamer,6
+2019,12,Convection microwave,1
+2019,12,Convection oven,6
+2019,12,Corn roaster,10
+2019,12,Crepe maker,3
+2019,12,Deep fryer,3
+2019,12,Earth oven,8
+2019,12,Electric cooker,2
+2019,12,Flattop grill,2
+2019,12,Food steamer,1
+2019,12,Fufu Machine,6
+2019,12,Hot plate,5
+2019,12,Instant Pot,6
+2019,12,Kitchener range,7
+2019,12,Masonry oven,1
+2019,12,Microwave oven,3
+2019,12,Pancake machine,9
+2019,12,Panini sandwich grill,4
+2019,12,Popcorn maker,4
+2019,12,Pressure cooker,4
+2019,12,Pressure fryer,3
+2019,12,Rice polisher,4
+2019,12,Roasting jack,5
+2019,12,Rocket mass heater,3
+2019,12,Rotisserie,7
+2019,12,Russian oven,7
+2019,12,Salamander broiler,4
+2019,12,Self-cleaning oven,7
+2019,12,Solar cooker,3
+2019,12,Sous-vide cooker,9
+2019,12,Stove,5
+2019,12,Tabun oven,8
+2019,12,Toaster and toaster ovens,4
+2019,12,Turkey fryer,9
+2019,12,Vacuum fryer,6
+2019,12,Waffle iron,2
+2019,12,Wet grinder,5
+2020,1,Air fryer,2
+2020,1,Beehive oven,2
+2020,1,Chorkor oven,5
+2020,1,Clome oven,1
+2020,1,Coffee pot,4
+2020,1,Combi steamer,9
+2020,1,Communal oven,4
+2020,1,Earth oven,7
+2020,1,Electric cooker,1
+2020,1,Fire pot,2
+2020,1,Instant Pot,3
+2020,1,Kitchener range,4
+2020,1,Microwave oven,3
+2020,1,Multicooker,7
+2020,1,Pressure fryer,5
+2020,1,Reflector oven,5
+2020,1,Rice cooker,1
+2020,1,Rocket mass heater,2
+2020,1,Russian oven,6
+2020,1,Slow cooker,3
+2020,1,Soy milk maker,2
+2020,1,Susceptor,4
+2020,1,Tabun oven,2
+2020,1,Waffle iron,3
+2020,2,Bread machine,1
+2020,2,Butane torch,2
+2020,2,Cheesemelter,4
+2020,2,Chocolatera,1
+2020,2,Clome oven,4
+2020,2,Coffee pot,5
+2020,2,Convection microwave,2
+2020,2,Hot box (appliance),3
+2020,2,Hot plate,4
+2020,2,Kitchener range,4
+2020,2,Pancake machine,2
+2020,2,Reflector oven,9
+2020,2,Salamander broiler,5
+2020,2,Self-cleaning oven,3
+2020,2,Soy milk maker,2
+2020,2,Susceptor,5
+2020,2,Tabun oven,5
+2020,2,Toaster and toaster ovens,1
